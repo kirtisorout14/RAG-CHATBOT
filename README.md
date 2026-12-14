@@ -1,4 +1,4 @@
-# 🤖 Project 3 — RAG-Powered Document Q&A Chatbot
+# 🤖 Project — RAG-Powered Document Q&A Chatbot
 
 **Stack:** Python · LangChain (LCEL) · Sentence-Transformers · Gemini API · FAISS · Streamlit  
 **Technique:** Retrieval-Augmented Generation (RAG)  
