@@ -146,6 +146,4 @@ search → grounded answer generation with page-level source attribution.
 Deployed on HuggingFace Spaces with a Streamlit chat UI.
 ```
 
----
 
-*Project 3 of 3 | TCS NQT Prime AI/ML Portfolio*
